@@ -3,6 +3,7 @@ practical IT support projects, troubleshooting guides, and technical docmentatio
 #IT Support Learning
 
 Welcome to my IT learning portfolio!
+
 ##About Me
 
 I am an IT diploma graduate building my practical knowledge and skills in Information Technology.
