@@ -36,5 +36,3 @@ A failed ping does not always indicate a DNS problem, because ICMP traffic may b
 ## 6. Conclusion
 DNS troubleshooting helps identify whether a problem is related to domain name resolution or network connectivity
 
-6. Conclusion
-DNS troubleshooting helps identify whether a problem is related to domain name resolution or network connectivity
