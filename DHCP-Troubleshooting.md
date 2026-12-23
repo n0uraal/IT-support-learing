@@ -10,10 +10,10 @@ APIPA stands for Automatic Private IP Addressing.
 When a device cannot obtain an IP address from a DHCP server, Windows may automatically assign an address starting with 169.254.x.x.
 
 ### 3. Common DHCP Issues
-- • DHCP server is unavailable.
-- • Network connection problems.
-- • Incorrect IP configuration.
-- • Device cannot obtain an IP address automatically.
+ • DHCP server is unavailable.
+ • Network connection problems.
+ • Incorrect IP configuration.
+ • Device cannot obtain an IP address automatically.
 
 ### 4. Troubleshooting Steps
 1. Check the network connection.
